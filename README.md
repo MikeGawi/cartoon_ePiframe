@@ -22,7 +22,9 @@ Based on a great work of [Fred's ImageMagick Scripts](http://www.fmwconcepts.com
 
 ## Installation
 
-On working ePiframe:
+On ePiframe 2.4 or newer: *Plugins - Install* in the WebUI, then restart the service (*Tools - Restart Service*).
+
+By hand, on working ePiframe:
 
 * Clone to ePiframe plugins path:
 	```
