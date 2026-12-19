@@ -1,6 +1,6 @@
-<img align="right" src="https://github.com/MikeGawi/cartoon_ePiframe/blob/master/assets/cart.gif" width="400">
-
 # Cartoon_ePiframe
+
+<img align="right" src="https://github.com/MikeGawi/cartoon_ePiframe/blob/master/assets/cart.gif" width="400">
 
 <img src="https://raw.githubusercontent.com/MikeGawi/cartoon_ePiframe/badges/tests.svg" alt="tests"> <img src="https://raw.githubusercontent.com/MikeGawi/cartoon_ePiframe/badges/coverage.svg" alt="coverage"> <img src="https://raw.githubusercontent.com/MikeGawi/cartoon_ePiframe/badges/ruff.svg" alt="ruff"> <img src="https://raw.githubusercontent.com/MikeGawi/cartoon_ePiframe/badges/mypy.svg" alt="mypy"> <img src="https://raw.githubusercontent.com/MikeGawi/cartoon_ePiframe/badges/epiframe.svg" alt="ePiframe">
 
@@ -9,6 +9,8 @@ Photo cartoon-like style preprocessing plugin for [ePiframe](https://github.com/
 This plugin has been created with [ePiframe_plugin](https://github.com/MikeGawi/ePiframe_plugin) template.
 
 Based on a great work of [Fred's ImageMagick Scripts](http://www.fmwconcepts.com/imagemagick)
+
+<br clear="right">
 
 ## Requirements
 
